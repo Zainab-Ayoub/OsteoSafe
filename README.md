@@ -167,7 +167,7 @@ Urdu
 ## 1. Clone the repository
 
 ```bash
-git clone 
+git clone https://github.com/Zainab-Ayoub/OsteoSafe.git
 cd OsteoSafe
 ```
 
